@@ -1,0 +1,28 @@
+Exercici 1. 2/2
+
+  import math
+  def Ct(C0, k, t): 
+      ct=C0*math.exp(-k*t)
+      print (ct)
+      return ct 
+
+Si fas un return amb una variable, utilitza-la a fora:
+
+  for t in range (26):
+     Ct(200,3,t) ---> Afegeix concentracio = Ct(200,3,t)
+
+Exercici 2. 1,75/2
+Fixa't que en el teu codi "hi_es" sempre és "True". Hauries d'haver fet:
+
+if nombre_apareix == 0:
+    hi_es = False
+else:
+    hi_es = True
+
+Exercici 3. 2/2
+
+Exercici 4. 2/2 
+
+Exercici 5. 1/2
+
+Nota: 8,75
